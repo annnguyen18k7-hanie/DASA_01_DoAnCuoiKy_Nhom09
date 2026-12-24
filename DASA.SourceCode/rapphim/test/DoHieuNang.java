@@ -1,5 +1,3 @@
-package test;
-
 import cautruc.BangBam;
 import cautruc.HangDoi;
 import mohinh.SoDoGhe;
